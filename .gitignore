@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*-workspace/
+.DS_Store
+Thumbs.db
+*.skill

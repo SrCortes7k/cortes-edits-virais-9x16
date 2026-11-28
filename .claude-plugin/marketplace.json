@@ -1,0 +1,11 @@
+{
+  "name": "cortes-edits",
+  "owner": { "name": "Luiz Felype Pinheiro Dos Reis - SrCortêsSC" },
+  "plugins": [
+    {
+      "name": "cortes-edits-virais-9x16",
+      "source": "./",
+      "description": "Reels 9:16 com a moldura da sua página, em lote, sem cortar legenda."
+    }
+  ]
+}

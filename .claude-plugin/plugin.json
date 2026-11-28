@@ -1,0 +1,7 @@
+{
+  "name": "cortes-edits-virais-9x16",
+  "version": "1.0.0",
+  "description": "Cortês edits virais 9x16: transforma vídeos repostados em Reels 1080x1920 com a moldura da sua página, sem cortar legenda, com laterais borradas, sem metadados, em lote.",
+  "author": { "name": "Luiz Felype Pinheiro Dos Reis - SrCortêsSC" },
+  "keywords": ["reels", "instagram", "9x16", "ffmpeg", "template", "moldura", "edição em lote"]
+}

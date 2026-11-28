@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/skills/cortes-edits-virais-9x16/scripts/checar_ferramentas.py\" --hook 2>/dev/null || python \"${CLAUDE_PLUGIN_ROOT}/skills/cortes-edits-virais-9x16/scripts/checar_ferramentas.py\" --hook 2>/dev/null || echo \"[Cortês edits virais 9x16] Python não encontrado. Na primeira vez que a skill for usada, rode o instalador do passo 0 do SKILL.md.\"",
+            "timeout": 30
+          }
+        ]
+      }
+    ]
+  }
+}
